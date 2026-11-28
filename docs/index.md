@@ -7,6 +7,8 @@ hide:
 
 # Home Buttons
 
+> **Home Buttons is retired.** The products are no longer manufactured or sold. This repository and documentation remain available for existing users, as-is.
+
 **Open source devices simplifying your smart home.**
 
 *Designed for Home Assistant :simple-homeassistant:.*
@@ -105,17 +107,6 @@ A device featuring industrial-grade buttons and a rugged aluminum enclosure. Doe
 [*Learn more...*](industrial/)
 
 </div>
-
----
-
-## Where To Get
-
-You can buy *Home Buttons* on [*Tindie*](https://www.tindie.com/stores/plab/?ref=offsite_badges&utm_source=sellers_nplan&utm_medium=badges&utm_campaign=badge_medium){:target="_blank"} or
-[*Lectronz*](https://www.lectronz.com/stores/plab).
-
-<a href="https://www.tindie.com/stores/plab/?ref=offsite_badges&utm_source=sellers_nplan&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
-
-<a href="https://www.lectronz.com/stores/plab"><img alt="I sell on Lectronz" src="https://www.lectronz.com/static/badges/i-sell-on-lectronz-medium.png" /></a>
 
 ---
 
